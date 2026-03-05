@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Contador de Cliques</title>
+
+<style>
+  #contador {
+    padding: 15px;
+    font-size: 20px;
+    width: 200px;
+    text-align: center;
+    border-radius: 8px;
+    color: white;
+    
+  }
+</style>
+
+</head>
+<body>
+
+<button onclick="contarClique()">Clique aqui</button>
+
+<p id="contador">Cliques: 0</p>
+
+<script>
+let contador = 0;
+
+function contarClique() {
+    contador++;
+
+    const paragrafo = document.getElementById("contador");
+    paragrafo.textContent = "Cliques: " + contador;
+
+    if (contador % 2 === 0) {
+        paragrafo.style.backgroundColor = "green";
+    } else {
+        paragrafo.style.backgroundColor = "red";
+    }
+}
+</script>
+
+</body>
+</html>

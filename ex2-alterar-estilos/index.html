@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Alternar Cor</title>
+
+<style>
+  #caixa {
+    width: 200px;
+    height: 200px;
+    background-color: blue;
+    margin-top: 20px;
+  }
+</style>
+
+</head>
+<body>
+
+<button onclick="alternarCor()">Trocar cor</button>
+
+<div id="caixa"></div>
+
+<script>
+function alternarCor() {
+    const div = document.getElementById("caixa");
+
+    if (div.style.backgroundColor === "blue") {
+        div.style.backgroundColor = "orange";
+    } else {
+        div.style.backgroundColor = "blue";
+    }
+}
+</script>
+
+</body>
+</html>

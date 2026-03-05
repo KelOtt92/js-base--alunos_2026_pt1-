@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Mudar Texto</title>
+</head>
+<body>
+
+<button id="botao">Clique aqui</button>
+
+<p id="texto">Texto original</p>
+
+<script>
+const botao = document.getElementById("botao");
+const paragrafo = document.getElementById("texto");
+
+botao.addEventListener("click", function() {
+    paragrafo.textContent = "Olá, Mundo!";
+    
+});
+</script>
+
+</body>
+</html>
